@@ -4,7 +4,7 @@
 
 	<groupId>com.sdl.oss</groupId>
 	<artifactId>oss-parent</artifactId>
-	<version>1.0.6</version>
+	<version>1.0.7-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name>SDL Open Source Parent POM</name>
 
@@ -66,7 +66,7 @@
 		<url>https://github.com/sdl/oss-parent.git</url>
 		<connection>scm:git:https://github.com/sdl/oss-parent.git</connection>
 		<developerConnection>scm:git:git@github.com:sdl/oss-parent.git</developerConnection>
-		<tag>oss-parent-1.0.6</tag>
+		<tag>HEAD</tag>
 	</scm>
 
 	<profiles>
